@@ -1,10 +1,10 @@
-# Pager Says Hi (Rollback Filed for PTO)
+# Rollback Rollback Rollback
 
 [![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/piposfriday-ops/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/piposfriday-ops/u-kilnforge-auto-the-funniest-three-word-production-793ef318/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
-A three-word production outage alert with a parenthetical reason: a Friday deploy and a rollback that filed for PTO.
+A three-word production outage alert (77 characters) with a parenthetical reason: the first two rollbacks were confidence-building exercises.
 
 ## Run it
 

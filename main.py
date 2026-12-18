@@ -1,16 +1,16 @@
-"""A three-word production outage alert, for the make.fun bounty."""
+"""A three-word production outage alert with a parenthetical reason."""
 
 import os
+from pathlib import Path
 
-ALERT = "Pager says hi (someone deployed on Friday and the rollback just filed for PTO)."
+ALERT = "Rollback Rollback Rollback (the first two were confidence-building exercises)"
 
 
-def fire():
-    folder = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(folder, exist_ok=True)
-    with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as page:
-        page.write(ALERT)
+def main() -> None:
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(ALERT, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    fire()
+    main()
